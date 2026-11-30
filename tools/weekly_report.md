@@ -1,12 +1,12 @@
-# Dinner Club weekly refresh - 2026-11-23 20:57
+# Dinner Club weekly refresh - 2026-11-30 22:03
 
 **Result:** OK
 **Menus on the app:** 56 restaurants (was 56)
-**On the map:** 64 restaurants
+**On the map:** 71 restaurants
 
 ## Menus and social links (exit 0)
 ```
- 22-bowens              ok 192 items (structured+rendered)
+uctured+rendered)
   annies                 too few items (0, text) - link only (kept last good copy)
   anthonys               no menu url
   aquidneck-pizzeria     kept checked copy (scrape found 117 items by linked-pdf)
@@ -39,7 +39,7 @@
   lucia                  too few items (3, text) - link only (kept last good copy)
   mainsail               ok 67 items (structured)
   mamma-luisas           kept checked copy (scrape found 19 items by text)
-  marcos                 kept checked copy (scrape found 23 items by linked-pdf)
+  marcos                 error SSLError: HTTPSConnectionPool(host='www.marcosri.com', port=443): Max retries exceeded wit
   marcos-cafe            no menu url
   martinos               ok 24 items (structured)
   mews                   too few items (0, text) - link only (kept last good copy)
@@ -61,7 +61,7 @@
   saltwater              too few items (5, pdf) - link only (kept last good copy)
   skiff-bar              too few items (0, text) - link only
   smoke-house            no menu url
-  stoneacre-brasserie    ok 241 items (structured)
+  stoneacre-brasserie    ok 242 items (structured)
   stoneacre-garden       ok 262 items (structured)
   tavern-broadway        too few items (0, text) - link only
   the-deck               no menu url (kept checked copy)
@@ -80,7 +80,7 @@ places: skipped - GOOGLE_PLACES_API_KEY not set
 
 ## Map coordinates (exit 0)
 ```
-64 of 66 geocoded
+71 of 73 geocoded
   boat-house osm
   martinos osm
   mews rejected out-of-area 41.43632,-71.502367

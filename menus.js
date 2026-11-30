@@ -255,7 +255,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "22-bowens": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -758,7 +758,7 @@ const MENUS = {
 {
 "desc": "house infused pineapple vodka",
 "name": "22 Doli",
-"price": "$14.00"
+"price": "$15.00"
 },
 {
 "desc": "rye, amaro, ginger, lemon",
@@ -3957,7 +3957,7 @@ const MENUS = {
 "source": "https://benjaminsnewportri.com/"
 },
 "blue-plate": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "linked-pdf",
 "sections": [
 {
@@ -4349,7 +4349,7 @@ const MENUS = {
 "source": "https://www.blueplatedinerri.com/lunch-dinner"
 },
 "brick-alley": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
@@ -6307,7 +6307,7 @@ const MENUS = {
 "source": "https://www.clawnhammer.com/s/CLAW-AND-HAMMER-MENU-9226.pdf"
 },
 "cluck-house": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
@@ -9519,7 +9519,7 @@ const MENUS = {
 "source": "https://www.foodworksfamilyrestaurant.com/menu (Breakfast, Lunch, Drinks and Desserts PDFs)"
 },
 "helmway": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
@@ -11028,7 +11028,7 @@ const MENUS = {
 "source": "https://josamericanbistro.com/current-menu/ (+ /dessert-menu/, /childrens-menu/, /cocktail-menu/)"
 },
 "jt-commons": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -12183,7 +12183,7 @@ const MENUS = {
 "source": "https://www.opentable.com/r/the-kitchen-table-middletown"
 },
 "la-forge": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
@@ -12508,7 +12508,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "mainsail": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
@@ -13754,7 +13754,7 @@ const MENUS = {
 "source": "https://www.marcosri.com/ (+ catering PDF https://www.marcosri.com/_files/ugd/e3afd1_f53a39f598a0494db8ad3762944ee226.pdf)"
 },
 "martinos": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
@@ -14409,7 +14409,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "mooring": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -17169,25 +17169,25 @@ const MENUS = {
 "source": "https://b3177136.assetcdn.net/3177136/wp-content/uploads/2025/06/UPDATED-MENU_compressed-pdf.jpg"
 },
 "perro-salado": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
 "items": [
 {
-"desc": "Crispy White Corn Tortilla Chips topped with Shrimp Sauteed in Sweet-Chili Glaze, Cheese Blend,",
-"name": "SWEET CHILI SHRIMP NACHOS",
+"desc": "White Corn Chips topped with Grilled Chicken Tossed in Buffalo Sauce, Peppers, Onions, Black Beans, Cheese Blend, Sour Cream and Pico de Gallo",
+"name": "CLASSIC NACHOS",
+"price": "$16"
+},
+{
+"desc": "White Corn Chips topped with Grilled Chicken Tossed in Buffalo Sauce, Peppers, Onions, Black Beans, Cheese Blend, Sour Cream and Pico de Gallo",
+"name": "BUFFALO CHICKEN NACHOS",
 "price": "$20"
 },
 {
-"desc": "Refried Pinto Beans, House and Oaxaca Cheeses, Crispy White Corn Tortilla Chips,",
-"name": "CHORIZO & POTATO NACHOS",
-"price": "$18"
-},
-{
-"desc": "Crispy White Corn Tortilla Chips topped with Shrimp Sauteed in Sweet-Chili Glaze, Cheese Blend,",
-"name": "CLASSIC NACHOS",
-"price": "$16"
+"desc": "White Corn Chips topped with Grilled Chicken Tossed in Buffalo Sauce, Peppers, Onions, Black Beans, Cheese Blend, Sour Cream and Pico de Gallo",
+"name": "BBQ DUCK NACHOS",
+"price": "$20"
 },
 {
 "desc": "Served with Tortilla Chips, Warm Tostones and Toasted Pipians",
@@ -18260,7 +18260,7 @@ const MENUS = {
 "source": "https://www.internationalpocketcafe.com/"
 },
 "portsmouth-publick": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -19840,7 +19840,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "reef": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
@@ -20647,7 +20647,7 @@ const MENUS = {
 "source": "https://irismiddlewareprodv4weu.blob.core.windows.net/fileresources/public/iris/MRIOTE/MARHOT/PVDLW/SKIFF26.pdf"
 },
 "stoneacre-brasserie": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
@@ -20728,14 +20728,14 @@ const MENUS = {
 "price": "$16"
 },
 {
-"desc": "truffled celery root puree, snap dragon apples",
-"name": "Boudin Blanc",
-"price": "$16"
+"desc": "crispy potatoes, cheese curds, duck confit gravy",
+"name": "Poutine",
+"price": "$24"
 },
 {
-"desc": "flashed with beurre noisette, ponzu & crispy shallots *",
-"name": "Yellowfin Tuna",
-"price": "$24"
+"desc": "globe artichoke, aromatics, saffron aioli",
+"name": "Artichoke a la barigoule",
+"price": "$18"
 },
 {
 "desc": "1/2 oz $44 or 1 oz $68",
@@ -21904,7 +21904,7 @@ const MENUS = {
 "source": "https://www.stoneacrebrasserie.com/newport-historic-hill-stoneacre-brasserie-food-menu"
 },
 "stoneacre-garden": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
@@ -24348,7 +24348,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "vieste": {
-"checked": "2026-11-23T20:52:08+00:00",
+"checked": "2026-11-30T21:57:51+00:00",
 "how": "structured",
 "sections": [
 {
