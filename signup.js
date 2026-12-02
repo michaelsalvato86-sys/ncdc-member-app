@@ -1286,11 +1286,89 @@ const SIGNUP = {
   "blackout": "Not valid in July or August.",
   "rules": "Only the Tavern side is participating; the seafood side is closed.",
   "isNew": false
+ },
+ "1639": {
+  "name": "1639",
+  "address": "1 Goat Island, Newport, RI 02840",
+  "phone": "401-849-2600",
+  "url": "https://www.newportharborisland.com/dine/1639/",
+  "bio": "1639 is the signature waterfront restaurant at Newport Harbor Island Resort. Located on Goat Island, it serves fresh seafood, hand-crafted pasta, and signature cocktails with sweeping views of Newport Harbor.",
+  "offer": {
+   "breakfast": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "lunch": [],
+   "dinner": [
+    0,
+    1,
+    2,
+    6
+   ]
+  },
+  "blackout": "Christmas Eve.",
+  "rules": "",
+  "isNew": true
+ },
+ "mews-tavern": {
+  "name": "Mews Tavern",
+  "address": "456 Main St, Wakefield, RI 02879",
+  "phone": "401-783-9370",
+  "url": "https://www.mewstavern.com",
+  "bio": "Originally a small fisherman’s tavern which opened in 1947, the Mews has transformed into a legendary Rhode Island restaurant and bar with something for everyone. The Mews boasts 3 unique bars, serving 69 beers on tap including many local micro-brews and rare and limited offerings. The extensive menu offers locally sourced seafood, meat and produce which changes seasonally. The full menu can be enjoyed 7 days a week in all 3 bars plus a large dining room affectionately known as the “tree room.” The Mews is proud to serve award winning burgers, pizza, wings and much more in a setting like no other.",
+  "offer": {
+   "breakfast": [],
+   "lunch": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "dinner": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "blackout": "",
+  "rules": "Valid for dine-in only.",
+  "isNew": true
+ },
+ "one-pelham-east": {
+  "name": "One Pelham East",
+  "address": "270 Thames Street, Newport, RI 02840",
+  "phone": "401-847-9460",
+  "url": "https://www.thepelham.com",
+  "bio": "Located in the heart of downtown Newport, One Pelham East has been family owned and operated since 1975. Dine in a historic brownstone building with daily live music, a diverse menu, cocktails and a friendly staff. Kitchen hours vary, so check thepelham.com or call to see when the kitchen is open.",
+  "offer": {
+   "breakfast": [],
+   "lunch": [
+    5,
+    6
+   ],
+   "dinner": [
+    2,
+    3,
+    4
+   ]
+  },
+  "blackout": "Not valid 10:00 p.m. – 12:00 a.m.",
+  "rules": "Lobster and crab dishes and specials excluded. Gratuity not included; please tip on the total value of the check prior to deduction.",
+  "isNew": true
  }
 };
-const SIGNUP_IDS = ["22-bowens", "annies", "anthonys", "bagel-boys", "bar-12", "ben-jerrys", "benjamins", "blue-plate-diner", "brick-alley", "buskers", "caleb-broad", "chomp", "claw-hammer", "cluck-house", "diegos-newport", "east-ferry", "flos", "foodworks", "hooked", "jos", "jt-commons", "la-forge", "little-clam", "lucia", "mainsail", "mamma-luisa", "marcos-cafe", "marcos", "martinos", "north-end", "obriens", "pasta-vino", "perro-salado", "pickles", "portsmouth-publick", "pour-judgement", "prudence", "skiff-bar", "smoke-house", "tavern-broadway", "the-deck", "food-shack", "the-helmway", "the-hungry-monkey", "mooring", "quencher", "red-parrot", "reef", "titos-cantina", "vieste", "wallys", "wharf-southern"];
+const SIGNUP_IDS = ["22-bowens", "annies", "anthonys", "bagel-boys", "bar-12", "ben-jerrys", "benjamins", "blue-plate-diner", "brick-alley", "buskers", "caleb-broad", "chomp", "claw-hammer", "cluck-house", "diegos-newport", "east-ferry", "flos", "foodworks", "hooked", "jos", "jt-commons", "la-forge", "little-clam", "lucia", "mainsail", "mamma-luisa", "marcos-cafe", "marcos", "martinos", "north-end", "obriens", "pasta-vino", "perro-salado", "pickles", "portsmouth-publick", "pour-judgement", "prudence", "skiff-bar", "smoke-house", "tavern-broadway", "the-deck", "food-shack", "the-helmway", "the-hungry-monkey", "mooring", "quencher", "red-parrot", "reef", "titos-cantina", "vieste", "wallys", "wharf-southern", "1639", "mews-tavern", "one-pelham-east"];
 (function(){
   RESTAURANTS.forEach(function(r){ var s = SIGNUP[r.id]; if (s) { Object.keys(s).forEach(function(k){ if (k !== 'isNew') r[k] = s[k]; }); if (!s.blackout) delete r.blackout; if (!s.rules) delete r.rules; if (s.status) {} } });
-  Object.keys(SIGNUP).forEach(function(id){ if (!RESTAURANTS.some(function(r){ return r.id === id; })) { var s = SIGNUP[id], r = { id: id }; Object.keys(s).forEach(function(k){ if (k !== 'isNew') r[k] = s[k]; }); RESTAURANTS.push(r); } });
+  SIGNUP_IDS.forEach(function(id){ if (!RESTAURANTS.some(function(r){ return r.id === id; })) { var s = SIGNUP[id], r = { id: id }; Object.keys(s).forEach(function(k){ if (k !== 'isNew') r[k] = s[k]; }); RESTAURANTS.push(r); } });
   for (var i = RESTAURANTS.length - 1; i >= 0; i--) if (SIGNUP_IDS.indexOf(RESTAURANTS[i].id) < 0) RESTAURANTS.splice(i, 1);
 })();
