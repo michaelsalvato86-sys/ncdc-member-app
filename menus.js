@@ -255,7 +255,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "22-bowens": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -3957,7 +3957,7 @@ const MENUS = {
 "source": "https://benjaminsnewportri.com/"
 },
 "blue-plate": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "linked-pdf",
 "sections": [
 {
@@ -4349,7 +4349,7 @@ const MENUS = {
 "source": "https://www.blueplatedinerri.com/lunch-dinner"
 },
 "brick-alley": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {
@@ -6307,7 +6307,7 @@ const MENUS = {
 "source": "https://www.clawnhammer.com/s/CLAW-AND-HAMMER-MENU-9226.pdf"
 },
 "cluck-house": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {
@@ -6315,52 +6315,52 @@ const MENUS = {
 {
 "desc": "Potato bun, crispy fried chicken, house-made pickles, cluck sauce.",
 "name": "The Clucker",
-"price": "$11.00"
+"price": "$11.50"
 },
 {
 "desc": "Potato bun, crispy fried chicken, seahawk sauce, house-made slaw.",
 "name": "Spicy Clucker",
-"price": "$11.00"
+"price": "$11.50"
 },
 {
 "desc": "Potato bun, crispy fried chicken, onion ring, cheddar, BBQ sauce.",
 "name": "BBQ Clucker",
-"price": "$11.00"
+"price": "$11.50"
 },
 {
 "desc": "Potato bun, crispy fried chicken, lettuce, tomato, buffalo sauce.",
 "name": "Buffalo Clucker",
-"price": "$11.00"
+"price": "$11.50"
 },
 {
 "desc": "Potato bun, crispy fried chicken, bacon, lettuce, tomato, mayo.",
 "name": "BLT Clucker",
-"price": "$12.00"
+"price": "$12.50"
 },
 {
 "desc": "Potato bun, crispy fried chicken, romaine, shaved parm, croutons, Caesar dressing.",
 "name": "Caesar Clucker",
-"price": "$11.00"
+"price": "$11.50"
 },
 {
 "desc": "Potato bun, grilled chicken, romaine, tomato, cheddar, bacon, cluck sauce.",
 "name": "Grilled Chicken Clucker",
-"price": "$11.00"
+"price": "$12.00"
 },
 {
 "desc": "Potato bun, crispy fried chicken, house-made slaw, pickles, Nashville hot sauce.",
 "name": "Nashville Clucker",
-"price": "$11.00"
+"price": "$11.50"
 },
 {
-"desc": "Potato bun, crispy fried chicken, double bacon, spicy maple syrup.",
-"name": "Maple Clucker",
-"price": "$13.00"
+"desc": "Potato bun, crispy fried chicken, bacon, house-made slaw, honey mustard.",
+"name": "Honey Mustard Clucker",
+"price": "$12.00"
 },
 {
 "desc": "Potato bun, crispy fried chicken, lettuce, tomato, bacon, fresh jalapeño, ranch dressing.",
 "name": "Jalapeno Ranch Clucker",
-"price": "$12.00"
+"price": "$12.50"
 }
 ],
 "title": "Sandwiches"
@@ -6370,22 +6370,17 @@ const MENUS = {
 {
 "desc": "Grilled or fried chicken, romaine, shaved parmesan, croutons, caesar dressing.",
 "name": "Chicken Caesar",
-"price": "$12.00"
+"price": "$12.50"
 },
 {
 "desc": "Grilled or fried buffalo chicken, romaine, red onions, banana peppers, tomatoes, blue cheese crumbles, blue cheese dressing.",
 "name": "Buffalo Chicken",
-"price": "$13.00"
+"price": "$13.50"
 },
 {
 "desc": "Grilled or fried chicken, romaine, bacon, house ranch.",
 "name": "Chicken Bacon Ranch",
-"price": "$12.00"
-},
-{
-"desc": "Choice of wedge stealth dippers, curly fries, sweet potato waffle fries, or tater tots (+$1). Topped with mac & cheese, crispy chicken, bacon, scallions, and your choice of sauce.",
-"name": "Cluck Bowl",
-"price": "$15.00"
+"price": "$12.50"
 }
 ],
 "title": "Salads & Wraps"
@@ -6393,29 +6388,29 @@ const MENUS = {
 {
 "items": [
 {
-"desc": "Choose one sauce.",
+"desc": "Choice of 1 sauce.",
 "name": "6 Wings",
-"price": "$9.00"
+"price": "$9.50"
 },
 {
 "desc": "Choice of 2 sauces.",
 "name": "12 Wings",
-"price": "$18.00"
+"price": "$19.00"
 },
 {
 "desc": "Choice of 3 sauces.",
 "name": "18 Wings",
-"price": "$24.00"
+"price": "$25.00"
 },
 {
 "desc": "Choice of 4 sauces.",
 "name": "24 Wings",
-"price": "$30.00"
+"price": "$32.00"
 },
 {
 "desc": "Choice of 8 sauces.",
 "name": "48 Wings",
-"price": "$60.00"
+"price": "$64.00"
 }
 ],
 "title": "Wings"
@@ -6425,22 +6420,22 @@ const MENUS = {
 {
 "desc": "Choice of 1 sauce.",
 "name": "3 Pieces",
-"price": "$7.00"
+"price": "$7.50"
 },
 {
 "desc": "Choice of 1 sauce.",
 "name": "5 Pieces",
-"price": "$12.00"
+"price": "$13.00"
 },
 {
 "desc": "Choice of 3 sauces.",
 "name": "15 Pieces",
-"price": "$30.00"
+"price": "$32.00"
 },
 {
 "desc": "Choice of 6 sauces.",
 "name": "30 Pieces",
-"price": "$60.00"
+"price": "$64.00"
 }
 ],
 "title": "Tenders"
@@ -6448,54 +6443,64 @@ const MENUS = {
 {
 "items": [
 {
+"desc": "Choice of wedge stealth dippers, curly fries, sweet potato waffle fries, or tater tots (+$1.00). Topped with mac & cheese, crispy chicken, bacon, scallions, and your choice of sauce.",
+"name": "Cluck Bowl",
+"price": "$17.50"
+}
+],
+"title": "Cluck Bowl"
+},
+{
+"items": [
+{
 "desc": "",
 "name": "Tater Tots",
-"price": "$7.00"
+"price": "$7.50"
 },
 {
 "desc": "",
 "name": "Coleslaw",
-"price": "$3.00"
+"price": "$3.50"
 },
 {
 "desc": "Add cinnamon maple butter +$1.00",
 "name": "Cornbread",
-"price": "$4.00"
+"price": "$4.50"
 },
 {
 "desc": "",
 "name": "Mac & Cheese",
-"price": "$5.00"
+"price": "$5.50"
 },
 {
 "desc": "",
 "name": "Stealth Dipper Wedge Fries",
-"price": "$5.00"
-},
-{
-"desc": "",
-"name": "Cheesy Fries",
-"price": "$7.00"
-},
-{
-"desc": "",
-"name": "Curly Fries",
 "price": "$6.00"
 },
 {
 "desc": "",
-"name": "Onion Rings",
-"price": "$7.00"
+"name": "Cheesy Fries",
+"price": "$7.50"
 },
 {
 "desc": "",
-"name": "Creamed Spinach",
-"price": "$5.00"
+"name": "Curly Fries",
+"price": "$6.50"
+},
+{
+"desc": "",
+"name": "Onion Rings",
+"price": "$7.50"
+},
+{
+"desc": "",
+"name": "Crispy Cajun Broccoli",
+"price": "$4.50"
 },
 {
 "desc": "",
 "name": "Sweet Potato Fries",
-"price": "$5.00"
+"price": "$6.00"
 },
 {
 "desc": "",
@@ -6504,13 +6509,18 @@ const MENUS = {
 },
 {
 "desc": "",
-"name": "Pasta Salad",
+"name": "Creamy Pasta Salad",
 "price": "$5.00"
+},
+{
+"desc": "",
+"name": "Elote Bites",
+"price": "$6.00"
 },
 {
 "desc": "Side of ranch or blue cheese",
 "name": "Celery & Carrots",
-"price": "$3.00"
+"price": "$3.25"
 }
 ],
 "title": "Sides"
@@ -6520,22 +6530,22 @@ const MENUS = {
 {
 "desc": "Mac & cheese, crispy fried chicken, house-made BBQ sauce, bacon, scallions.",
 "name": "BBQ Mac & Cheese",
-"price": "$15.00"
+"price": "$15.50"
 },
 {
-"desc": "Mac & cheese, crispy fried chicken, house made traditonal buffalo sauce, bacon, scallions.",
+"desc": "Mac & cheese, crispy fried chicken, house made traditional buffalo sauce, bacon, scallions.",
 "name": "Buffalo Mac & Cheese",
-"price": "$15.00"
+"price": "$15.50"
 },
 {
-"desc": "Curly or stealth dipper fries, cheese sauce, bacon, clluck sauce, scallions.",
+"desc": "Curly or stealth dipper fries, cheese sauce, bacon, cluck sauce, scallions.",
 "name": "Cluck Fries",
-"price": "$12.00"
+"price": "$12.50"
 },
 {
 "desc": "Tater tots, cheese sauce, choice of sauce, bacon, scallions.",
 "name": "Loaded Tots",
-"price": "$13.00"
+"price": "$13.50"
 }
 ],
 "title": "Shareable Sides"
@@ -6545,30 +6555,40 @@ const MENUS = {
 {
 "desc": "",
 "name": "Tender Combo",
-"price": "$16.00/5"
+"price": "$20.00/5"
 },
 {
 "desc": "",
 "name": "Wing Combo",
-"price": "$15.00/6"
+"price": "$19.00/6"
 },
 {
 "desc": "1 sandwich.",
 "name": "Sandwich Combo",
-"price": "$22.00"
+"price": "$23.00"
 },
 {
 "desc": "1 salad or wrap.",
 "name": "Salad/Wrap Combo",
-"price": "$20.00"
+"price": "$21.00"
 },
 {
 "desc": "1 bowl.",
 "name": "Bowl Combo",
-"price": "$24.00"
+"price": "$25.00"
 }
 ],
 "title": "Meal Combos"
+},
+{
+"items": [
+{
+"desc": "",
+"name": "Bread Pudding",
+"price": "$6.00"
+}
+],
+"title": "Dessert"
 },
 {
 "items": [
@@ -6583,13 +6603,8 @@ const MENUS = {
 "price": ""
 },
 {
-"desc": "Draft Beers $3.00",
+"desc": "Draft Beers $4.75",
 "name": "Thursday",
-"price": ""
-},
-{
-"desc": "Fried chicken buckets.",
-"name": "Friday-Sunday",
 "price": ""
 }
 ],
@@ -6653,13 +6668,8 @@ const MENUS = {
 "price": ""
 },
 {
-"desc": "Dry rub.",
-"name": "Lemon Pepper",
-"price": ""
-},
-{
-"desc": "Dry rub.",
-"name": "Maple Bourbon",
+"desc": "Cheese sauce, Old Bay.",
+"name": "Chesapeake Cheese",
 "price": ""
 },
 {
@@ -6669,7 +6679,7 @@ const MENUS = {
 },
 {
 "desc": "Buffalo, pterodactyl.",
-"name": "T - Rex",
+"name": "T-Rex",
 "price": ""
 },
 {
@@ -6680,6 +6690,11 @@ const MENUS = {
 {
 "desc": "Dry rub.",
 "name": "Chipotle",
+"price": ""
+},
+{
+"desc": "Dry rub.",
+"name": "Lemon Pepper",
 "price": ""
 },
 {
@@ -6703,6 +6718,11 @@ const MENUS = {
 "price": ""
 },
 {
+"desc": "Cajun, lemon pepper.",
+"name": "CLP",
+"price": ""
+},
+{
 "desc": "Cayenne pepper, chili oil, garlic.",
 "name": "Nashville Hot",
 "price": ""
@@ -6715,11 +6735,6 @@ const MENUS = {
 {
 "desc": "Nashville hot, Caribbean jerk.",
 "name": "Nashville Jerk",
-"price": ""
-},
-{
-"desc": "Nashville hot, peri peri.",
-"name": "Country Heat",
 "price": ""
 },
 {
@@ -6748,6 +6763,16 @@ const MENUS = {
 "price": ""
 },
 {
+"desc": "New school American cheese spicy blend.",
+"name": "Hot Cheese",
+"price": ""
+},
+{
+"desc": "Traditional buffalo, spicy blend.",
+"name": "Xtra Hot Buffalo",
+"price": ""
+},
+{
 "desc": "House-made secret sauce, hot sauce.",
 "name": "Seahawk Sauce",
 "price": ""
@@ -6758,13 +6783,8 @@ const MENUS = {
 "price": ""
 },
 {
-"desc": "New school American cheese spicy blend.",
-"name": "Hot Cheese",
-"price": ""
-},
-{
-"desc": "Think you can handle the hottest peppers on earth? | Sign the waiver and prove it | Warning: Potential embarrassment may occur",
-"name": "Death",
+"desc": "Think you can handle the hottest peppers on earth? Sign the waiver and prove it. Warning: potential embarrassment may occur.",
+"name": "Death Sauce",
 "price": ""
 }
 ],
@@ -9519,7 +9539,7 @@ const MENUS = {
 "source": "https://www.foodworksfamilyrestaurant.com/menu (Breakfast, Lunch, Drinks and Desserts PDFs)"
 },
 "helmway": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {
@@ -11028,7 +11048,7 @@ const MENUS = {
 "source": "https://josamericanbistro.com/current-menu/ (+ /dessert-menu/, /childrens-menu/, /cocktail-menu/)"
 },
 "jt-commons": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -12183,7 +12203,7 @@ const MENUS = {
 "source": "https://www.opentable.com/r/the-kitchen-table-middletown"
 },
 "la-forge": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {
@@ -12508,7 +12528,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "mainsail": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {
@@ -13754,7 +13774,7 @@ const MENUS = {
 "source": "https://www.marcosri.com/ (+ catering PDF https://www.marcosri.com/_files/ugd/e3afd1_f53a39f598a0494db8ad3762944ee226.pdf)"
 },
 "martinos": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {
@@ -14409,7 +14429,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "mooring": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -14703,16 +14723,6 @@ const MENUS = {
 "desc": "1 1/4 pound lobster, local white fish, mussels, shrimp, potatoes, fennel, white-wine shellfish broth, saffron aioli",
 "name": "Bouillabaisse (For Two)",
 "price": "$99.00"
-},
-{
-"desc": "garlic mashed potato, roasted brussels sprouts, carrot & pearl onion, pumpkin-sage stuffing, whole berry cranberry sauce, brown butter-bourbon gravy",
-"name": "Roasted Helger's Farm Turkey",
-"price": "$36.00"
-},
-{
-"desc": "herbed baby shrimp & crab stuffing, spinach, cauliflower puree, champagne-citrus beurre blanc",
-"name": "Stuffed Sole",
-"price": "$46.00"
 }
 ],
 "title": "Mains"
@@ -15633,6 +15643,16 @@ const MENUS = {
 "desc": "",
 "name": "2024 vermentino, cantina mesa ‘giunco’ sardinia, italy",
 "price": "$50.00"
+},
+{
+"desc": "",
+"name": "2022 pinot blanc, kelley fox ‘freedom hill’ willamette valley, oregon",
+"price": "$75.00"
+},
+{
+"desc": "",
+"name": "2022 gruner vetliner, steininger 'grand cru', kamptal, austria",
+"price": "$68.00"
 }
 ],
 "title": "Interesting Whites"
@@ -17169,25 +17189,30 @@ const MENUS = {
 "source": "https://b3177136.assetcdn.net/3177136/wp-content/uploads/2025/06/UPDATED-MENU_compressed-pdf.jpg"
 },
 "perro-salado": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {
 "items": [
 {
-"desc": "White Corn Chips topped with Grilled Chicken Tossed in Buffalo Sauce, Peppers, Onions, Black Beans, Cheese Blend, Sour Cream and Pico de Gallo",
+"desc": "Sauteed Shrimp in Suiza Sauce on Crispy Corn Tortillas with Melted Cheese and Black Beans,",
+"name": "~ ESPECIALES ~ MONDAY NIGHT IS NACHO NIGHT AT PERRO",
+"price": "$18"
+},
+{
+"desc": "Sauteed Shrimp in Suiza Sauce on Crispy Corn Tortillas with Melted Cheese and Black Beans,",
+"name": "SHRIMP SUIZA NACHOS",
+"price": "$18"
+},
+{
+"desc": "Refried Pinto Beans, House and Oaxaca Cheeses, Crispy White Corn Tortilla Chips,",
+"name": "CHORIZO & POTATO NACHOS",
+"price": "$18"
+},
+{
+"desc": "Sauteed Shrimp in Suiza Sauce on Crispy Corn Tortillas with Melted Cheese and Black Beans,",
 "name": "CLASSIC NACHOS",
 "price": "$16"
-},
-{
-"desc": "White Corn Chips topped with Grilled Chicken Tossed in Buffalo Sauce, Peppers, Onions, Black Beans, Cheese Blend, Sour Cream and Pico de Gallo",
-"name": "BUFFALO CHICKEN NACHOS",
-"price": "$20"
-},
-{
-"desc": "White Corn Chips topped with Grilled Chicken Tossed in Buffalo Sauce, Peppers, Onions, Black Beans, Cheese Blend, Sour Cream and Pico de Gallo",
-"name": "BBQ DUCK NACHOS",
-"price": "$20"
 },
 {
 "desc": "Served with Tortilla Chips, Warm Tostones and Toasted Pipians",
@@ -18260,7 +18285,7 @@ const MENUS = {
 "source": "https://www.internationalpocketcafe.com/"
 },
 "portsmouth-publick": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -19840,7 +19865,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "reef": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {
@@ -20647,7 +20672,7 @@ const MENUS = {
 "source": "https://irismiddlewareprodv4weu.blob.core.windows.net/fileresources/public/iris/MRIOTE/MARHOT/PVDLW/SKIFF26.pdf"
 },
 "stoneacre-brasserie": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {
@@ -21904,7 +21929,7 @@ const MENUS = {
 "source": "https://www.stoneacrebrasserie.com/newport-historic-hill-stoneacre-brasserie-food-menu"
 },
 "stoneacre-garden": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {
@@ -24348,7 +24373,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "vieste": {
-"checked": "2026-11-30T21:57:51+00:00",
+"checked": "2026-12-07T22:29:35+00:00",
 "how": "structured",
 "sections": [
 {

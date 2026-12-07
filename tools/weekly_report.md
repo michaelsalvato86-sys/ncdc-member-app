@@ -1,8 +1,8 @@
-# Dinner Club weekly refresh - 2026-11-30 22:03
+# Dinner Club weekly refresh - 2026-12-07 22:36
 
 **Result:** OK
 **Menus on the app:** 56 restaurants (was 56)
-**On the map:** 71 restaurants
+**On the map:** 72 restaurants
 
 ## Menus and social links (exit 0)
 ```
@@ -21,7 +21,7 @@ uctured+rendered)
   buskers                no menu url (kept checked copy)
   caleb-broad            too few items (2, text+rendered) - link only
   claw-hammer            kept checked copy (scrape found 6 items by linked-pdf)
-  cluck-house            ok 83 items (structured)
+  cluck-house            ok 85 items (structured)
   diegos                 too few items (0, text+rendered) - link only (kept last good copy)
   diegos-newport         no menu url
   east-ferry             too few items (5, text) - link only (kept last good copy)
@@ -43,20 +43,20 @@ uctured+rendered)
   marcos-cafe            no menu url
   martinos               ok 24 items (structured)
   mews                   too few items (0, text) - link only (kept last good copy)
-  mooring                ok 388 items (structured+rendered)
+  mooring                ok 383 items (structured+rendered)
   north-end              no menu url (kept checked copy)
   obriens                no menu url (kept checked copy)
   one-bellevue           no menu url
   one-pelham             too few items (2, text) - link only
   pasta-vino             no menu url
-  perro-salado           ok 44 items (structured)
+  perro-salado           ok 45 items (structured)
   pickles                kept checked copy (scrape found 49 items by text)
   pocket-cafe            no menu url (kept checked copy)
   portsmouth-publick     ok 90 items (structured+rendered)
   pour-judgement         no menu url (kept checked copy)
   prudence               no menu url
   quencher               kept checked copy (scrape found 8 items by linked-pdf)
-  red-parrot             too few items (4, text+rendered) - link only (kept last good copy)
+  red-parrot             too few items (0, text+rendered) - link only (kept last good copy)
   reef                   ok 79 items (structured)
   saltwater              too few items (5, pdf) - link only (kept last good copy)
   skiff-bar              too few items (0, text) - link only
@@ -80,10 +80,11 @@ places: skipped - GOOGLE_PLACES_API_KEY not set
 
 ## Map coordinates (exit 0)
 ```
-71 of 73 geocoded
+72 of 75 geocoded
   boat-house osm
   martinos osm
   mews rejected out-of-area 41.43632,-71.502367
+  mews-tavern rejected out-of-area 41.43632,-71.502367
   mooring no match
   portsmouth-publick no match
   yagi osm
