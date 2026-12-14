@@ -544,7 +544,7 @@ const SIGNUP = {
     6
    ]
   },
-  "blackout": "",
+  "blackout": "Not valid July, August and September.",
   "rules": "Lobster and filet mignon dishes are excluded.",
   "isNew": false
  },
