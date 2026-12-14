@@ -545,7 +545,7 @@ const SIGNUP = {
    ]
   },
   "blackout": "",
-  "rules": "",
+  "rules": "Lobster and filet mignon dishes are excluded.",
   "isNew": false
  },
  "little-clam": {
