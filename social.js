@@ -88,6 +88,10 @@ const SOCIAL = {
 "facebook": "https://www.facebook.com/mammaluisarest/",
 "instagram": "https://www.instagram.com/mammaluisarest/"
 },
+"marcos": {
+"facebook": "https://www.facebook.com/MarcosSubsRI",
+"instagram": "https://www.instagram.com/marcos__ri/"
+},
 "marcos-cafe": {
 "facebook": "https://www.facebook.com/MarcosSubsRI",
 "instagram": "https://www.instagram.com/marcos__ri/"

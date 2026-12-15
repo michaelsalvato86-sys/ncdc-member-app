@@ -255,7 +255,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "22-bowens": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -3957,7 +3957,7 @@ const MENUS = {
 "source": "https://benjaminsnewportri.com/"
 },
 "blue-plate": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "linked-pdf",
 "sections": [
 {
@@ -4349,7 +4349,7 @@ const MENUS = {
 "source": "https://www.blueplatedinerri.com/lunch-dinner"
 },
 "brick-alley": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {
@@ -6307,7 +6307,7 @@ const MENUS = {
 "source": "https://www.clawnhammer.com/s/CLAW-AND-HAMMER-MENU-9226.pdf"
 },
 "cluck-house": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {
@@ -9539,7 +9539,7 @@ const MENUS = {
 "source": "https://www.foodworksfamilyrestaurant.com/menu (Breakfast, Lunch, Drinks and Desserts PDFs)"
 },
 "helmway": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {
@@ -11048,7 +11048,7 @@ const MENUS = {
 "source": "https://josamericanbistro.com/current-menu/ (+ /dessert-menu/, /childrens-menu/, /cocktail-menu/)"
 },
 "jt-commons": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -12203,7 +12203,7 @@ const MENUS = {
 "source": "https://www.opentable.com/r/the-kitchen-table-middletown"
 },
 "la-forge": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {
@@ -12528,7 +12528,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "mainsail": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {
@@ -13774,7 +13774,7 @@ const MENUS = {
 "source": "https://www.marcosri.com/ (+ catering PDF https://www.marcosri.com/_files/ugd/e3afd1_f53a39f598a0494db8ad3762944ee226.pdf)"
 },
 "martinos": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {
@@ -14429,7 +14429,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "mooring": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -15093,11 +15093,6 @@ const MENUS = {
 "desc": "Portland, ME, Belgian Wheat",
 "name": "ALLAGASH WHITE - 5.2%",
 "price": "$9.00"
-},
-{
-"desc": "Dublin, Ireland, Stout",
-"name": "GUINNESS 'IRISH DRY’ - 4.2%",
-"price": "$9.00"
 }
 ],
 "title": "Bottled Beer"
@@ -15128,6 +15123,11 @@ const MENUS = {
 "desc": "Portland, ME | Copper Ale",
 "name": "Rising Tide ‘Ishmael’ - 4.9%",
 "price": "$8.00"
+},
+{
+"desc": "Dublin, Ireland | Stout",
+"name": "guinness ‘irish dry’ - 4.2%",
+"price": "$9.00"
 }
 ],
 "title": "Draft Beer"
@@ -15551,11 +15551,6 @@ const MENUS = {
 },
 {
 "desc": "",
-"name": "2023 knights bridge ‘kb’, knights valley, california",
-"price": "$60.00"
-},
-{
-"desc": "",
 "name": "2023 poseidon vineyard 'obsidian' sonoma, california",
 "price": "$74.00"
 },
@@ -15653,6 +15648,11 @@ const MENUS = {
 "desc": "",
 "name": "2022 gruner vetliner, steininger 'grand cru', kamptal, austria",
 "price": "$68.00"
+},
+{
+"desc": "",
+"name": "2023 godello, emilio moro ‘el zarzal’ bierzo, spain",
+"price": "$69.00"
 }
 ],
 "title": "Interesting Whites"
@@ -17189,28 +17189,28 @@ const MENUS = {
 "source": "https://b3177136.assetcdn.net/3177136/wp-content/uploads/2025/06/UPDATED-MENU_compressed-pdf.jpg"
 },
 "perro-salado": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {
 "items": [
 {
-"desc": "Sauteed Shrimp in Suiza Sauce on Crispy Corn Tortillas with Melted Cheese and Black Beans,",
-"name": "~ ESPECIALES ~ MONDAY NIGHT IS NACHO NIGHT AT PERRO",
+"desc": "Crispy White Corn Tortilla Chips, Fried Chicken Tenders Tossed with Mango Habanero Sauce,",
+"name": "~ ESPECIALES ~ MONDAY NIGHT IS NACHO NIGHT AT PERRO ~",
 "price": "$18"
 },
 {
-"desc": "Sauteed Shrimp in Suiza Sauce on Crispy Corn Tortillas with Melted Cheese and Black Beans,",
-"name": "SHRIMP SUIZA NACHOS",
+"desc": "Crispy White Corn Tortilla Chips, Fried Chicken Tenders Tossed with Mango Habanero Sauce,",
+"name": "MANGO HABANERO CHICKEN NACHOS",
 "price": "$18"
 },
 {
-"desc": "Refried Pinto Beans, House and Oaxaca Cheeses, Crispy White Corn Tortilla Chips,",
-"name": "CHORIZO & POTATO NACHOS",
-"price": "$18"
+"desc": "Crispy White Corn Tortillas Topped with Marinated Hanger Steak, Sauteed Peppers, Onions, Black Beans,",
+"name": "STEAK NACHOS",
+"price": "$24"
 },
 {
-"desc": "Sauteed Shrimp in Suiza Sauce on Crispy Corn Tortillas with Melted Cheese and Black Beans,",
+"desc": "Crispy White Corn Tortilla Chips, Fried Chicken Tenders Tossed with Mango Habanero Sauce,",
 "name": "CLASSIC NACHOS",
 "price": "$16"
 },
@@ -18285,7 +18285,7 @@ const MENUS = {
 "source": "https://www.internationalpocketcafe.com/"
 },
 "portsmouth-publick": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured+rendered",
 "sections": [
 {
@@ -19865,7 +19865,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "reef": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {
@@ -20672,7 +20672,7 @@ const MENUS = {
 "source": "https://irismiddlewareprodv4weu.blob.core.windows.net/fileresources/public/iris/MRIOTE/MARHOT/PVDLW/SKIFF26.pdf"
 },
 "stoneacre-brasserie": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {
@@ -21929,7 +21929,7 @@ const MENUS = {
 "source": "https://www.stoneacrebrasserie.com/newport-historic-hill-stoneacre-brasserie-food-menu"
 },
 "stoneacre-garden": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {
@@ -24373,7 +24373,7 @@ const MENUS = {
 "stale_since": "2026-10-12T18:35:51+00:00"
 },
 "vieste": {
-"checked": "2026-12-07T22:29:35+00:00",
+"checked": "2026-12-15T06:07:46+00:00",
 "how": "structured",
 "sections": [
 {

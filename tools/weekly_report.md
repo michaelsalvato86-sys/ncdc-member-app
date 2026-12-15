@@ -1,4 +1,4 @@
-# Dinner Club weekly refresh - 2026-12-07 22:36
+# Dinner Club weekly refresh - 2026-12-15 06:13
 
 **Result:** OK
 **Menus on the app:** 56 restaurants (was 56)
@@ -6,7 +6,7 @@
 
 ## Menus and social links (exit 0)
 ```
-uctured+rendered)
+-bowens              ok 192 items (structured+rendered)
   annies                 too few items (0, text) - link only (kept last good copy)
   anthonys               no menu url
   aquidneck-pizzeria     kept checked copy (scrape found 117 items by linked-pdf)
@@ -22,7 +22,7 @@ uctured+rendered)
   caleb-broad            too few items (2, text+rendered) - link only
   claw-hammer            kept checked copy (scrape found 6 items by linked-pdf)
   cluck-house            ok 85 items (structured)
-  diegos                 too few items (0, text+rendered) - link only (kept last good copy)
+  diegos                 error ConnectionError: HTTPSConnectionPool(host='www.diegosmiddletown.com', port=443): Max retries exce
   diegos-newport         no menu url
   east-ferry             too few items (5, text) - link only (kept last good copy)
   flos                   kept checked copy (scrape found 15 items by text)
@@ -39,18 +39,18 @@ uctured+rendered)
   lucia                  too few items (3, text) - link only (kept last good copy)
   mainsail               ok 67 items (structured)
   mamma-luisas           kept checked copy (scrape found 19 items by text)
-  marcos                 error SSLError: HTTPSConnectionPool(host='www.marcosri.com', port=443): Max retries exceeded wit
+  marcos                 too few items (1, text) - link only
   marcos-cafe            no menu url
   martinos               ok 24 items (structured)
   mews                   too few items (0, text) - link only (kept last good copy)
-  mooring                ok 383 items (structured+rendered)
+  mooring                ok 380 items (structured+rendered)
   north-end              no menu url (kept checked copy)
   obriens                no menu url (kept checked copy)
   one-bellevue           no menu url
   one-pelham             too few items (2, text) - link only
   pasta-vino             no menu url
   perro-salado           ok 45 items (structured)
-  pickles                kept checked copy (scrape found 49 items by text)
+  pickles                too few items (2, text) - link only
   pocket-cafe            no menu url (kept checked copy)
   portsmouth-publick     ok 90 items (structured+rendered)
   pour-judgement         no menu url (kept checked copy)
